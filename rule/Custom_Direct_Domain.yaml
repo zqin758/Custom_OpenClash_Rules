@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1219
+# TOTAL: 1229
 
 payload:
   - '+.00333118.com'
@@ -63,6 +63,7 @@ payload:
   - '+.618208.xyz'
   - '+.657192.com'
   - '+.66990000.xyz'
+  - '+.6apzfdx.com'
   - '+.6v520.net'
   - '+.71.am'
   - '+.737698.xyz'
@@ -97,6 +98,7 @@ payload:
   - '+.acgdraw.com'
   - '+.acggit.com'
   - '+.adbnjg.com'
+  - '+.adgo.top'
   - '+.adhuanxiao.com'
   - '+.admobile.top'
   - '+.admpv.com'
@@ -149,6 +151,7 @@ payload:
   - '+.argotunnel.com'
   - '+.argslink.com'
   - '+.armvm.com'
+  - '+.aroychmdcl.cc'
   - '+.asgardion.space'
   - '+.astrobox.online'
   - '+.atticus.vip'
@@ -549,6 +552,7 @@ payload:
   - '+.ichongjiayuan.com'
   - '+.icvcs.com'
   - '+.idazhe.net'
+  - '+.idc.cash'
   - '+.idphotoplus.com'
   - '+.idsduf.com'
   - '+.ifawj9hvvl.com'
@@ -681,6 +685,7 @@ payload:
   - '+.lucky.gd'
   - '+.luxiangwu.com'
   - '+.lw5.co'
+  - '+.lx51ib3szv.cc'
   - '+.lyihub.com'
   - '+.lyilife.com'
   - '+.lzgame.top'
@@ -709,6 +714,7 @@ payload:
   - '+.meloong.com'
   - '+.members.3322.org'
   - '+.meoof-pet.com'
+  - '+.metrix.bar'
   - '+.mfdqsc.com'
   - '+.miaona.app'
   - '+.miaotixing.com'
@@ -745,6 +751,7 @@ payload:
   - '+.myrny.xin'
   - '+.myshopex.com'
   - '+.mystery0.vip'
+  - '+.mytentv.com'
   - '+.myviewcloud.com'
   - '+.mzbcars.com'
   - '+.naitanghuyu.com'
@@ -756,6 +763,7 @@ payload:
   - '+.neihang.net'
   - '+.netzz.net'
   - '+.nhjdixj.com'
+  - '+.nht5dbh.cc'
   - '+.nicezhuanye.com'
   - '+.njlisi.top'
   - '+.njonemall.com'
@@ -858,6 +866,7 @@ payload:
   - '+.qweatherapi.com'
   - '+.qzy.xyz'
   - '+.qzyun.net'
+  - '+.r11cc.com'
   - '+.ranwen.tw'
   - '+.rayws.top'
   - '+.redenmc.com'
@@ -949,6 +958,7 @@ payload:
   - '+.svyun.com'
   - '+.sxdidc.com'
   - '+.sxjiabeide.com'
+  - '+.sxjkj22.top'
   - '+.sxlljm.com'
   - '+.sxstczx.com'
   - '+.sy1.top'
